@@ -137,5 +137,40 @@ All three PNG charts were visually inspected.
 The negative test detected one missing category,
 rejected the invalid dataset, and returned exit code 1.
 
-The staffing recommendation and clean VM rebuild
-remain pending until Week 13.
+The staffing recommendation is complete. Full VM rebuild was skipped.
+
+## Week 13 - Final Staffing Recommendation
+
+The final staffing recommendation is documented in report.md.
+
+Key findings:
+- Total incidents: 10,000
+- Business-hour incidents: 6,689
+- Average daily incidents: 111.11
+- Busiest hour: 4 PM
+- Peak average hourly arrivals: 7.83
+- Estimated concurrent agents needed: 3
+- Recommended total staffing: 6 agents
+
+The staffing calculation assumes 15 minutes of active
+handling time per incident and 80% agent utilization.
+
+## Final QA Testing
+
+The QA report is located at docs/qa-report-final.md
+relative to the repository root.
+
+All six test cases passed, including the negative
+test involving a missing incident category.
+
+Fresh Python environment verification passed. Full VM rebuild was skipped.
+
+## Regenerate All Analysis Outputs
+
+From the repository root, run:
+
+~/data-science-venv/bin/python capstone/data-science/generate_data.py && ~/data-science-venv/bin/python capstone/data-science/analyze_data.py
+
+The pipeline regenerates the dataset, quality report,
+three analysis CSV files, three PNG charts, and
+statistical results.

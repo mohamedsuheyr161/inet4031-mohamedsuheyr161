@@ -1,0 +1,31 @@
+]633;E;echo "Week 13 - Reproducibility Verification";0dbbe518-d0bd-4904-9f1f-70ae93467b11]633;CWeek 13 - Reproducibility Verification
+Wed Dec  9 06:23:46 AM UTC 2026
+Environment: Fresh Python virtual environment on existing VM
+Python 3.14.4
+No broken requirements found.
+check,value,expected,status
+total_records,10000,>=10000,PASS
+days_covered,90,>=90,PASS
+missing_categories,0,0,PASS
+closed_missing_resolution,0,0,PASS
+duplicate_ticket_ids,0,0,PASS
+Weekly Incident Volume Statistical Check
+Slope: 39.31 incidents per week
+P-value: 4.17438e-08
+R-squared: 0.9559
+Interpretation: Synthetic weekly incident volume significantly increased over time.
+Only complete seven-day weeks were tested.
+The data is synthetic and does not establish a real business trend.
+total 160K
+-rw-rw-r-- 1 osman osman 48K Dec  9 06:23 busiest_categories.png
+-rw-rw-r-- 1 osman osman 123 Dec  9 06:23 category_counts.csv
+-rw-rw-r-- 1 osman osman 180 Dec  9 06:23 data_quality.csv
+-rw-rw-r-- 1 osman osman 161 Dec  9 06:23 resolution_by_category.csv
+-rw-rw-r-- 1 osman osman 32K Dec  9 06:23 resolution_distribution.png
+-rw-rw-r-- 1 osman osman 307 Dec  9 06:23 stats.txt
+-rw-rw-r-- 1 osman osman 57K Dec  9 06:23 volume_trend.png
+-rw-rw-r-- 1 osman osman 102 Dec  9 06:23 weekly_volume.csv
+ M capstone/data-science/RUNBOOK.md
+ M docs/qa-report-final.md
+?? capstone/data-science/rebuild-verification.txt
+?? capstone/data-science/report.md

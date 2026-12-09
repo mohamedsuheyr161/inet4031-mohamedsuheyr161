@@ -91,8 +91,8 @@ Expected Result:
 At least one numerical statistical check with a plain-English
 interpretation and a report recommending a specific number of agents.
 
-Actual Result: Statistical check completed. Slope: 39.31 incidents per week. P-value: 4.17438e-08. R-squared: 0.9559. Staffing report remains pending until Week 13.
-Status: PARTIAL
+Actual Result: Statistical check completed. Slope: 39.31 incidents per week. P-value: 4.17438e-08. R-squared: 0.9559. Staffing report completed in capstone/data-science/report.md. Recommendation: retain six agents, with at least three agents working concurrently during business hours.
+Status: PASS
 
 ## Test Case 6: Invalid Data
 
@@ -118,10 +118,10 @@ analysis CSVs, charts, and statistical results can be regenerated.
 Expected Result:
 The rebuilt VM produces the required outputs successfully.
 
-Actual Result: Pending
-Status: Not Run
+Actual Result: Successfully regenerated the dataset, three analysis CSV files, three PNG charts, and statistical results using a fresh Python virtual environment. All five data quality checks passed. Evidence saved in capstone/data-science/rebuild-verification.txt. Full clean VM rebuild was not performed.
+Status: PARTIAL
 
 ## Final Sign-Off
 
-Overall Status: Pending
-Date: Pending
+Overall Status: Six test cases PASS. Fresh Python environment verification PASS. Full VM rebuild skipped.
+Date: 2026-12-09
