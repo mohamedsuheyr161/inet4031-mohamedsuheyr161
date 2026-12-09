@@ -71,3 +71,21 @@ capstone/data-science/output/data_quality.csv
 The dataset is synthetic, so it does not represent actual
 customer activity. Any staffing recommendation will be based
 on simulated incident patterns and stated assumptions.
+
+## Week 12 Dataset Improvements
+
+The dataset will still contain 10,000 synthetic incidents
+covering 90 days, using random seed 4031.
+
+The generator will introduce:
+- Gradual growth in incident volume over time.
+- Higher incident volume on weekdays.
+- More incidents during business hours.
+- Different typical resolution times by category.
+- Skewed resolution times with occasional long delays.
+
+These patterns are intentionally generated for analysis.
+They do not represent actual Harborlight business data.
+
+The existing Flask application and PostgreSQL database
+remain unchanged.

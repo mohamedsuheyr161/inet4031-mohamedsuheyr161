@@ -1,0 +1,7 @@
+Weekly Incident Volume Statistical Check
+Slope: 39.31 incidents per week
+P-value: 4.17438e-08
+R-squared: 0.9559
+Interpretation: Synthetic weekly incident volume significantly increased over time.
+Only complete seven-day weeks were tested.
+The data is synthetic and does not establish a real business trend.

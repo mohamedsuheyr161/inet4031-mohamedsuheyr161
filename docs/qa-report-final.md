@@ -21,8 +21,8 @@ Steps:
 Expected Result:
 At least 10,000 records covering at least 90 days.
 
-Actual Result: Pending
-Status: Not Run
+Actual Result: Generated 10,000 incidents covering 90 days.
+Status: PASS
 
 ## Test Case 2: Required Data Fields
 
@@ -41,8 +41,8 @@ Expected Result:
 Zero missing categories, zero closed tickets missing resolution
 times, and zero duplicate ticket IDs.
 
-Actual Result: Pending
-Status: Not Run
+Actual Result: Zero missing categories, zero closed tickets missing resolution times, and zero duplicate IDs.
+Status: PASS
 
 ## Test Case 3: Analysis Outputs
 
@@ -58,8 +58,8 @@ Expected Result:
 Three CSV files showing weekly incident volume, resolution
 times by category, and category rankings.
 
-Actual Result: Pending
-Status: Not Run
+Actual Result: Generated weekly_volume.csv, resolution_by_category.csv, and category_counts.csv. Verified their contents.
+Status: PASS
 
 ## Test Case 4: Charts
 
@@ -74,8 +74,8 @@ Steps:
 Expected Result:
 Three PNG charts with titles and labeled axes.
 
-Actual Result: Pending
-Status: Not Run
+Actual Result: Generated and visually inspected all three PNG charts. Each contains a title, labeled axes, and appropriate units.
+Status: PASS
 
 ## Test Case 5: Statistical Check and Staffing Report
 
@@ -91,8 +91,8 @@ Expected Result:
 At least one numerical statistical check with a plain-English
 interpretation and a report recommending a specific number of agents.
 
-Actual Result: Pending
-Status: Not Run
+Actual Result: Statistical check completed. Slope: 39.31 incidents per week. P-value: 4.17438e-08. R-squared: 0.9559. Staffing report remains pending until Week 13.
+Status: PARTIAL
 
 ## Test Case 6: Invalid Data
 
@@ -107,8 +107,8 @@ Steps:
 Expected Result:
 The validation detects the missing category and reports a failure.
 
-Actual Result: Pending
-Status: Not Run
+Actual Result: Invalid dataset with one missing category was rejected. Validation reported FAIL and returned exit code 1.
+Status: PASS
 
 ## Rebuild Verification - Week 13
 

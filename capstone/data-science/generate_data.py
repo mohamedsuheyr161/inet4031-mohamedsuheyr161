@@ -24,7 +24,15 @@ start_date = datetime(2026, 7, 1)
 records = []
 
 for ticket_id in range(1, 10001):
-    day = random.randint(0, 89)
+    day = random.choices(
+        range(90),
+        weights=[
+            (1 + d / 90) *
+            (1.5 if (start_date + timedelta(days=d)).weekday() < 5 else 1)
+            for d in range(90)
+        ],
+        k=1,
+    )[0]
 
     # Make sure the dataset covers exactly 90 days.
     if ticket_id == 1:
@@ -34,7 +42,11 @@ for ticket_id in range(1, 10001):
 
     created_at = start_date + timedelta(
         days=day,
-        hours=random.randint(0, 23),
+        hours=random.choices(
+            range(24),
+            weights=[3 if 8 <= h < 18 else 1 for h in range(24)],
+            k=1,
+        )[0],
         minutes=random.randint(0, 59),
     )
 
@@ -51,7 +63,13 @@ for ticket_id in range(1, 10001):
     )[0]
 
     resolution_hours = (
-        round(random.uniform(1, 72), 2)
+        round(random.lognormvariate({
+            "Login Issues": 1.0,
+            "Network Issues": 2.5,
+            "Software Issues": 2.0,
+            "Hardware Issues": 3.0,
+            "Account Access": 0.8,
+        }[category], 0.8), 2)
         if status == "Closed"
         else ""
     )
