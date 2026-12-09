@@ -90,3 +90,52 @@ Week 13:
 - Write the staffing recommendation report
 - Complete the documentation
 - Rebuild and verify the project on a clean VM
+
+## Week 12 - Analysis Pipeline
+
+The updated synthetic dataset includes increasing incident
+volume, weekday patterns, business-hour activity, and
+different resolution times by category.
+
+### Regenerate All Outputs
+
+From the repository root, run:
+
+~/data-science-venv/bin/python capstone/data-science/generate_data.py && ~/data-science-venv/bin/python capstone/data-science/analyze_data.py
+
+### Generated Outputs
+
+- output/data_quality.csv
+- output/weekly_volume.csv
+- output/resolution_by_category.csv
+- output/category_counts.csv
+- output/volume_trend.png
+- output/resolution_distribution.png
+- output/busiest_categories.png
+- output/stats.txt
+
+### Analysis Results
+
+- Total incidents: 10,000
+- Days covered: 90
+- Most frequent category: Login Issues (3,030 incidents)
+- Longest median resolution: Hardware Issues (20.33 hours)
+- Weekly volume slope: 39.31 incidents per week
+- P-value: 4.17438e-08
+- R-squared: 0.9559
+
+The statistical analysis excludes the final partial week.
+The results reflect intentionally generated synthetic
+patterns, not actual business activity.
+
+### QA Verification
+
+All five data quality checks passed.
+All three analysis CSVs were verified.
+All three PNG charts were visually inspected.
+
+The negative test detected one missing category,
+rejected the invalid dataset, and returned exit code 1.
+
+The staffing recommendation and clean VM rebuild
+remain pending until Week 13.
